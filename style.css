@@ -1,0 +1,74 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: sans-serif;
+    background-image: linear-gradient(to top, rgb(232, 224, 230));
+}
+
+.calculatrice {
+    background-color: rgb(221, 15, 104);
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 5px palevioletred;
+}
+
+.ecran {
+    width: 214px;
+    height: 100px;
+    background-color: rgb(245, 117, 213);
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 1px;
+    font-size: 2rem;
+}
+
+.touches{
+    display: grid;
+    grid-template-columns: repeat(4, 50px);
+    grid-template-rows: repeat(5, 50px);
+    grid-gap: 5px;
+}
+
+.bouton{
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    background-color: beige;
+    box-shadow: 0 3px plum;
+    font-size: 18px;
+}
+
+.bouton:active{
+    box-shadow: 0 1px purple;
+    transform: translateY(2px);
+}
+
+.bouton[data-key="Backspace"]{
+    background-color: rgb(227, 142, 250);
+    font-weight: bold;
+    color: white;
+    font-size: 30px;
+}
+
+.bouton[data-key="Enter"]{
+    grid-column: span 2;
+    background-color: rgb(47, 255, 95);
+    font-weight: bold;
+    color: white;
+    font-size: 25px;
+}
+
